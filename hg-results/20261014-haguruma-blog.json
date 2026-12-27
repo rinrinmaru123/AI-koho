@@ -1,5 +1,9 @@
 {
-  "ok": false,
-  "error": "MICROCMS_WRITE_API_KEY がこのリポジトリのSecretsにありません",
-  "at": "2026-11-17T09:52:01.469Z"
+  "ok": true,
+  "contentId": "dental-hygienist-career-options",
+  "link": "https://haguruma-dental.jp/blog/dental-hygienist-career-options/",
+  "editUrl": "https://haguruma.microcms.io/apis/blogs/dental-hygienist-career-options",
+  "published": true,
+  "notes": "faq欄に入れられなかったので、本文にQ&Aを入れました",
+  "at": "2026-12-27T23:49:34.537Z"
 }
