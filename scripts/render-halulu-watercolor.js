@@ -199,7 +199,7 @@ function slideHTML(s, i, n, seed, T) {
       <div style="display:flex;align-items:center;gap:14px;margin-top:30px;width:560px">${K.SPROUT(44)}<span class="dash"></span>${K.HEART(28)}</div>
       <div style="margin-top:26px;font-size:40px;line-height:1.6;color:#4A3434;font-weight:500">抜く・削る前に、<b style="font-size:48px;font-family:'Noto Serif CJK JP',serif">育てる。</b><br><span style="font-size:36px">2度と笑顔を失わせないために。</span></div>
       <div class="pill" style="margin-top:auto;font-size:40px;padding:28px 56px 28px 40px">${K.SPROUT(48, "#FFFFFF")}ご予約はプロフィールから　→</div>
-      <div style="margin-top:30px;padding-top:22px;border-top:2px solid ${T.line};font-family:'Noto Serif CJK JP',serif;font-size:31px;color:#4A3434;width:760px;white-space:nowrap">Halulu渋谷歯科 ｜ 渋谷駅近く・完全自費診療</div>
+      <div style="margin-top:30px;padding-top:22px;border-top:2px solid ${T.line};font-family:'Noto Serif CJK JP',serif;font-size:31px;color:#4A3434;width:760px;white-space:nowrap">Halulu渋谷歯科 ｜ 渋谷駅近くの歯科クリニック</div>
       <div style="height:40px"></div>${FOOT}</div>`;
   } else if (type === "info") {
     // 表にかぶらないよう、はるみちゃんは右上（タイトルの横）に小さく。吹き出しは付けない（2026-10-27 文字にかぶったため）

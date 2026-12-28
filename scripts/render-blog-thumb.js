@@ -89,7 +89,7 @@ body{--band:${B.cat};width:1200px;height:630px;background:linear-gradient(120deg
 <div class="wrap"><div class="brand">Halulu<small>渋谷歯科</small></div>
 ${cat ? `<div class="cat">${esc(cat)}</div>` : `<div style="margin-top:auto"></div>`}
 <div class="title">${t}</div><div class="line"></div>
-<div class="foot">Halulu渋谷歯科｜渋谷駅近く・完全自費診療</div></div></body></html>`;
+<div class="foot">Halulu渋谷歯科｜渋谷駅近くの歯科クリニック</div></div></body></html>`;
 }
 
 (async () => {

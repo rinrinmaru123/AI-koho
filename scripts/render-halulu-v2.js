@@ -125,7 +125,7 @@ function noteSlide(s, i, n, seed) {
       <div class="ttl" style="font-size:150px;line-height:1.25">歯を、<br><em>育てよう。</em></div>
       <div style="margin-top:40px;font-size:40px;line-height:1.8;font-weight:700">抜く・削る前に、<b>育てる。</b><br><span style="font-size:34px;color:${C.soft}">2度と笑顔を失わせないために。</span></div>
       <div class="next" style="margin-top:auto">ご予約はプロフィールから →</div>
-      <div style="margin-top:28px;font-size:30px;font-weight:800">Halulu渋谷歯科<span style="font-size:26px;color:${C.soft};font-weight:700">　渋谷駅近く・完全自費診療</span></div>
+      <div style="margin-top:28px;font-size:30px;font-weight:800">Halulu渋谷歯科<span style="font-size:26px;color:${C.soft};font-weight:700">　渋谷駅近くの歯科クリニック</span></div>
       <div style="height:30px"></div>${foot}`;
   } else if (s.type === "info") {
     over += img(CH.pick("mini", seed, i, s.chara), "right:60px;top:70px;height:200px");
@@ -208,7 +208,7 @@ function popSlide(s, i, n, seed) {
       <div class="ttl" style="margin-top:56px;font-size:150px">歯を、<br><em>育てよう。</em></div>
       <div style="margin-top:40px;font-size:38px;line-height:1.7;font-weight:800">抜く・削る前に、<b>育てる。</b><br><span style="font-size:32px;color:${C.soft}">2度と笑顔を失わせないために。</span></div>
       <div class="btn" style="margin-top:auto">ご予約はプロフィールから →</div>
-      <div style="margin-top:22px;font-size:28px;font-weight:800;color:${C.soft}">渋谷駅近く・完全自費診療</div>`;
+      <div style="margin-top:22px;font-size:28px;font-weight:800;color:${C.soft}">渋谷駅近くの歯科クリニック</div>`;
   } else if (s.type === "info") {
     over += img(CH.pick("mini", seed, i, s.chara), "right:90px;top:190px;height:200px");
     body = `<span class="tag">自由診療のご案内</span>
